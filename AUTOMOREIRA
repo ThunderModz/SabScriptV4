@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ThunderModz/Gandanya/refs/heads/main/Nohit", true))()
